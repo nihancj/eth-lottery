@@ -1,0 +1,11 @@
+{
+  "extends": "solhint:recommended",
+  "rules": {
+    "compiler-version": "off",
+	"import-path-check": "off",
+	"no-empty-blocks": "off",
+	"gas-custom-errors": "off",
+	"func-visibility": ["warn", { "ignoreConstructors": true }],
+	"use-natspec": "off"
+  }
+}

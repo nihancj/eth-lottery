@@ -1,0 +1,40 @@
+dependencies:
+  # - <organization/repo>@<version>
+  - smartcontractkit/chainlink-evm@contracts-v1.4.0
+
+compiler:
+  solc:
+    remappings:
+      - '@chainlink=smartcontractkit/chainlink-evm@contracts-v1.4.0'
+
+dotenv: .env
+
+networks:
+  default: development
+  development:
+    gas_price: auto
+    verify: False
+  ganache-local:
+    verify: False
+  mainnet-fork-dev:
+    gas_price: auto
+    verify: False
+    price_feed: '0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419'
+    link_token: '0x514910771AF9Ca656af840dff83E8264EcF986CA'
+    vrf_wrapper: '0x02aae1A04f9828517b3007f83f6181900CaD910c'
+  mainnet-fork:
+    gas_price: auto
+    verify: False
+    price_feed: '0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419'
+    link_token: '0x514910771AF9Ca656af840dff83E8264EcF986CA'
+    vrf_wrapper: '0x02aae1A04f9828517b3007f83f6181900CaD910c'
+  sepolia:
+    verify: False
+    price_feed: '0x694AA1769357215DE4FAC081bf1f309aDC325306'
+    link_token: '0x779877A7B0D9E8603169DdbD7836e478b4624789'
+    vrf_wrapper: '0x195f15F2d49d693cE265b4fB0fdDbE15b1850Cc1'
+  mainnet:
+    verify: False
+
+wallets:
+  from_key: ${PRIVATE_KEY}
